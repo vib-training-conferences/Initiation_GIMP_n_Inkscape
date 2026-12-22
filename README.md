@@ -135,7 +135,7 @@ Lesson overview
 
 Here are some great tips for learning and to get inspired for writing your own pipelines:
 
-- <span style="color:red">to be updated soon</span>
+- A video tutorial can be found on YouTube: [YouTube playlist on Inkscape by Derek Banas](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo) (13y ago)
 
 ## Next chapter
 

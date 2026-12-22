@@ -24,8 +24,8 @@ link:     https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@300&disp
 link:     https://fonts.googleapis.com/css2?family=Open+Sans&display=swap
 link:     https://raw.githubusercontent.com/vibbits/material-liascript/master/vib-styles.css
 
-tutor: Neuropixels
-edition: 1st 
+@edition:  2nd 
+@CourseTitle: Initiation GIMP and Inkscape; Inkscape chapter
 
 -->
 
@@ -48,13 +48,15 @@ Topics in this introduction:
 
 ## Inkscape
 
-Inkscape is a professional vector graphics editor for Windows, MacOS and Linux operating systems. It's free and open-source. During this training we will use **Inkscape 1.2**on Windows. To download the most recent version, browse to the [Inkscape Download page](https://inkscape.org/release/inkscape-1.2/). There is a series of tutorials for Inkscape: [Online Inkscape tutorials](https://inkscape.org/en/learn/tutorials/). An overview of all Inkscape extensions can be found on [this page](https://inkscape.org/en/gallery/=extension/?page=1&tags=0.91).
-A video tutorial can be found on YouTube: [YouTube playlist on Inkscape by Derek Banas](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
+Inkscape is a professional vector graphics editor for Windows, MacOS and Linux operating systems. It's free and open-source. During this training we will use **Inkscape 1.4**. To download the most recent version, browse to the [Inkscape Download page](https://inkscape.org/release/inkscape-1.4.4/). There is a series of tutorials for Inkscape: [Online Inkscape tutorials](https://inkscape.org/en/learn/). An overview of all Inkscape extensions can be found on [this page](https://inkscape.org/en/gallery/=extension/?page=1&tags=0.91).
+A video tutorial can be found on YouTube: [YouTube playlist on Inkscape by Derek Banas](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo).
 
 #### User Interface
 
 Inkscape is a single-window program. Drawing tools are on the left hand side, option docks are on the right.
 In the central window, you have the drawing area with default an A4 page as document layout. To select another format for e.g. posters, go to **File - Document** Properties. Next to the document size, you can adjust the background colour (default: transparant).
+
+<img src="../images/illustration_course_matrial_display.png" alt="drawing" width="500"/>
 
 #### Import Images
 
