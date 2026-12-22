@@ -1,8 +1,8 @@
 <!--
 
-author:   Christof De Bo
+author:   Christof De Bo, Bruna Piereck
 email:    training@vib.de
-version:  1.0.0
+version:  2.0.0
 language: en
 narrator: UK English Female
 
@@ -24,52 +24,32 @@ link:     https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@300&disp
 link:     https://fonts.googleapis.com/css2?family=Open+Sans&display=swap
 link:     https://raw.githubusercontent.com/vibbits/material-liascript/master/vib-styles.css
 
-tutor: GIMP & Inkscape
-edition: 4th 
+@edition:  2nd 
+@CourseTitle: Initiation GIMP and Inkscape
+
+import:   https://raw.githubusercontent.com/vib-tcp/training_material_template/refs/heads/main/macro.md
 
 -->
 
 # Initiation GIMP and Inkscape
 
-Hello and welcome to our @tutor workshop! We are very happy to have you here.
+Lesson overview
+----------------
 
-This is the @edition edition of this workshop, organised by the VIB.
-
-> We are using the interactive Open Educational Resource online/offline course infrastructure called LiaScript.
-> It is a distributed way of creating and sharing educational content hosted on github.
-> To see this document as an interactive LiaScript rendered version, click on the
-> following link/badge:
+> <i class="fa fa-lock"></i> **License:** [Creative Commons Attribution 4.0 International  License](https://creativecommons.org/licenses/by/4.0/deed.en)
+> <i class="fa fa-user"></i> **Target Audience:** Anyone interested in working with images, from admin, support to scientists
 >
-> [<img src="./images/logos/course_liascript.svg" width="150"/>](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/README.md#1) 
-> 
-
-
-
-## Lesson overview
-<section>
-
-<i class="fa fa-lock"></i> **License:** [Creative Commons Attribution share alike 4.0 International  License](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
-
-## General context
-
-This course is dedicated to introduce you to two freely available image manipulation tools that will help you create illustrations and treat your pictures.
-
-The **presentation** which goes alongside this material can be found [here](link).
-
-
-
+> <svg xmlns="http://www.w3.org/2000/svg" height="14" width="16" viewBox="0 0 576 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2023 Fonticons, Inc.--><path d="M384 64c0-17.7 14.3-32 32-32H544c17.7 0 32 14.3 32 32s-14.3 32-32 32H448v96c0 17.7-14.3 32-32 32H320v96c0 17.7-14.3 32-32 32H192v96c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h96V320c0-17.7 14.3-32 32-32h96V192c0-17.7 14.3-32 32-32h96V64z"/></svg> **Level:** Beginner  
 >
-> <i class="fa fa-user"></i> **Target Audience:** Anyone interested in wrking with images, from admin, support to scientists
+> <i class="fa fa-arrow-left"></i> **Prerequisites**  
+> There is none.
 >
->> <svg xmlns="http://www.w3.org/2000/svg" height="14" width="16" viewBox="0 0 576 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2023 Fonticons, Inc.--><path d="M384 64c0-17.7 14.3-32 32-32H544c17.7 0 32 14.3 32 32s-14.3 32-32 32H448v96c0 17.7-14.3 32-32 32H320v96c0 17.7-14.3 32-32 32H192v96c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h96V320c0-17.7 14.3-32 32-32h96V192c0-17.7 14.3-32 32-32h96V64z"/></svg> **Level:** Beginner  
+> <svg xmlns="http://www.w3.org/2000/svg" height="14" width="16" viewBox="0 0 576 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2023 Fonticons, Inc.--><path d="M384 64c0-17.7 14.3-32 32-32H544c17.7 0 32 14.3 32 32s-14.3 32-32 32H448v96c0 17.7-14.3 32-32 32H320v96c0 17.7-14.3 32-32 32H192v96c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h96V320c0-17.7 14.3-32 32-32h96V192c0-17.7 14.3-32 32-32h96V64z"/></svg> **Level:** Beginner  
 >
-
-<i class="fa fa-arrow-left"></i> **Prerequisites**  
-None.
-
-<i class="fa fa-bookmark"></i> **Description**  
-This course consist of .....
-
+> <i class="fa fa-bookmark"></i> **Description**  
+> This course is dedicated to introduce you to two freely available image manipulation tools that will help you create illustrations and treat your pictures.
+> The **presentation** which goes alongside this material can be found [here](link).
+>
 > <i class="fa fa-arrow-right"></i> **Learning Outcomes:**  
 > By the end of the course, learners will be able to:
 >
@@ -85,68 +65,77 @@ This course consist of .....
 >
 > 6. Create and integrate ..... [Creating]
 >
-> Check more about [Bloom's taxonomy](https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/) to categorize the levels in educational goals
+> <i class="fa fa-hourglass"></i> **Time estimation**: 8h
+>
+> <i class="fa fa-asterisk"></i> **Requirements:** 
+> You need to install: 
+> - [GIMP](https://www.gimp.org/downloads/) 
+> - [InkScape](https://inkscape.org/release/inkscape-1.4.4/)
+> 
+> Details about technical requirements are described in the chapter [Get Ready](./Chapters/GetReady4training.md).
+>
+> <i class="fa fa-envelope-open-text"></i> **Supporting Materials**:
+> 
+> 1. [Exercises and solutions](link)
+> 2. [Slides](./Presentations/GIMP_Inkscape_2024.pdf)
+> 3. [VIB guidelines](./Presentations/VIB-guideline-on-image-manipulation.pdf)  
+>
+> ## Proposed Schedule
+>
+> - 9:30 - 11:00 - session
+> - 11:00 - 11:15 - break
+> - 11:15 - 12:45 - session
+> - 12:45 - 13:45 - lunch
+> - 13:45 - 15:15 - session
+> - 15:15 - 15:30 - break
+> - 15:30 - 17:00 - session
+>
+> <i class="fa fa-life-ring"></i> **Acknowledgement**:
+>
+> * [VIB Technologies](https://www.vib.be/)
+> <i class="fa fa-anchor"></i> **PURL**:  <span style="color:red">not yet available</span>
+>
+>
+> ## Authors and Contributors
+>
+> Authors
+>
+> [<img src="https://raw.githubusercontent.com/vib-training-conferences/training_material_template/refs/heads/main/docs/images/ORCID-iD_icon_vector.svg" width="20"/>](http://orcid.org/0000-0002-8210-4756) Christof De Bo
+> >
+> [<img src="https://raw.githubusercontent.com/vib-training-conferences/training_material_template/refs/heads/main/docs/images/ORCID-iD_icon_vector.svg" width="20"/>](http://orcid.org/0000-0001-5958-0669) Bruna Piereck
+> 
+> Contributors
+>
+> We welcome conributions
+>
+> ## Citing this lesson
+>
+> Please cite as:
+>
+> 1. <span style="color:red">to be updated soon</span>
+>
+> ## Chapters List <span style="color:red">(to be updated soon)</span>
+>
+> | Chapter | Title                                               |
+> | :---- | :------------------------------------------------     |
+> | 0     | [About the course](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/README.md#1)|
+> | 1     | [Get ready for the course, instalation and pre-reading](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/Chapters/GetReady4training.md#1) |
+> | 2     | [GIMP](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/Chapters/Chapter01.md#1)                                                          |
+> | 3     | [Inkscape](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/Chapters/Chapter02.md#1)                                                      |
 
-<i class="fa fa-hourglass"></i> **Time estimation**: 8h
 
-<i class="fa fa-asterisk"></i> **Requirements:** The (technical) installation requirements are described in the [installations](./Chapters/GetReady4training.md) section.
+# Workshop and Material organization
 
-### Chapters List
+> We are using the interactive Open Educational Resource online/offline course infrastructure called LiaScript.
+> It is a distributed way of creating and sharing educational content hosted on github.
+> To see this document as an interactive LiaScript rendered version, click on the
+> following link/badge: [LiaScript](https://liascript.github.io/course/?https://raw.githubusercontent.com/vib-tcp/training_material_template/main/README.md)
 
-| Chapter | Title                                               |
-| :---- | :------------------------------------------------     |
-| 0     | [About the course](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/README.md#1)|
-| 1     | [Get ready for the course, instalation and pre-reading](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/Chapters/GetReady4training.md#1) |
-| 2     | [GIMP](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/Chapters/Chapter01.md#1)                                                          |
-| 3     | [Inkscape](https://liascript.github.io/course/?https://raw.githubusercontent.com/vibbits/Initiation_GIMP_n_Inkscape/main/Chapters/Chapter02.md#1)                                                      |
-
-
-<i class="fa fa-envelope-open-text"></i> **Supporting Materials**:
-
-1. [Exercises and solutions](link)
-2. [Slides](./Presentations/GIMP_Inkscape_2024.pdf)
-3. [VIB guidelines](./Presentations/VIB-guideline-on-image-manipulation.pdf)  
-
-<i class="fa fa-life-ring"></i> **Acknowledgement**:
-
-* [VIB Technologies](https://www.vib.be/)
-
-## Authors
-
-Christof De Bo - [OrcID](link)
-
-## Contributors
-
-Name - [OrcID](link)
-
-<i class="fa fa-anchor"></i> **PURL**:  
-
-## Proposed Schedule
-
-Schedule day 1:
-
-- 9:30 - 11:00 - session
-- 11:00 - 11:15 - break
-- 11:15 - 12:45 - session
-- 12:45 - 13:45 - lunch
-- 13:45 - 15:15 - session
-- 15:15 - 15:30 - break
-- 15:30 - 17:00 - session
-
-## Citing this lesson
-
-Please cite as:
-
-  1. ...
-
-</section>
-
-
-## References
+# References
 
 Here are some great tips for learning and to get inspired for writing your own pipelines:
 
-- Nextflow's official documentation ([link](https://www.nextflow.io/docs/latest/index.html))
+- <span style="color:red">to be updated soon</span>
 
 ## Next chapter
 
@@ -178,6 +167,44 @@ Authors: @[orcid(Alexander Botzki)](https://orcid.org/0000-0001-6691-4233), @[or
 
 Technical Editors: Alexander Botzki
 
-License: [![CC BY SA](img/picture003.jpg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+License: [<img src="images/cc-by-sa.png](https://raw.githubusercontent.com/vib-training-conferences/CRISPR-practice_n_theory-genome-engineering/refs/heads/main/docs/images/CCBY4.0.png" width="30"/>](https://creativecommons.org/licenses/by/4.0/deed.en) [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/deed.en)
 
+
+```json   @JSONLD
+{
+  "@context": "https://schema.org/",
+  "@type": "LearningResource",
+  "@id": "https://elixir-europe-training.github.io/ELIXIR-TrP-TeSS/",
+  "http://purl.org/dc/terms/conformsTo": {
+    "@type": "CreativeWork",
+    "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE"
+  },
+  "description": "This course is dedicated to introduce you to two freely available image manipulation tools that will help you create illustrations and treat your pictures.",
+  "keywords": "Image manipulation, illustartions, scientific images",
+  "name": "Initiation GIMP and Inkscape",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "educationalLevel": "beginner",
+  "competencyRequired": "none",
+  "teaches": [
+    "LO1",
+    "LO2",
+    "LO3"
+  ],
+  "audience": "Scientists, Admin staf",
+  "inLanguage": "en-US",
+  "learningResourceType": [
+    "Lesson"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Christof De Bo"
+    },
+    {
+      "@type": "Person",
+      "name": "Bruna Piereck"
+    }
+  ]
+}
+```
 
